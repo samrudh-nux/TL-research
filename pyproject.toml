@@ -1,4 +1,4 @@
-﻿[project]
+[project]
 name = "talentlens"
 version = "0.1.0"
 description = "A Python project exploring skill-oriented job data processing and recommendation workflows."
@@ -14,6 +14,13 @@ dependencies = [
 [build-system]
 requires = ["uv_build>=0.12.3,<0.13.0"]
 build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = "public_src"
+
+[tool.pytest.ini_options]
+pythonpath = ["public_src"]
+testpaths = ["tests"]
 
 [dependency-groups]
 dev = [

@@ -1,4 +1,4 @@
-﻿# Python environment
+# Python environment
 .venv/
 venv/
 __pycache__/
@@ -28,12 +28,41 @@ outputs/
 *.joblib
 *.zip
 
+# Allow only the synthetic public example dataset
+!examples/
+examples/*
+!examples/run_demo.py
+!examples/sample_jobs.csv
+
+# Allow the clean public Python implementation
+!public_src/
+public_src/*
+!public_src/talentlens/
+public_src/talentlens/*
+!public_src/talentlens/__init__.py
+!public_src/talentlens/models/
+public_src/talentlens/models/*
+!public_src/talentlens/models/__init__.py
+!public_src/talentlens/models/role_classifier.py
+!public_src/talentlens/preprocessing/
+public_src/talentlens/preprocessing/*
+!public_src/talentlens/preprocessing/__init__.py
+!public_src/talentlens/preprocessing/skills.py
+!public_src/talentlens/evaluation/
+public_src/talentlens/evaluation/*
+!public_src/talentlens/evaluation/__init__.py
+!public_src/talentlens/evaluation/metrics.py
+
 # Exclude unpublished implementation
 src/talentlens/analysis/
 src/talentlens/ingest/
+src/talentlens/data/
+src/talentlens/models/
 
 # Local files
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
+
+src/
