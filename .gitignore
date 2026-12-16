@@ -1,0 +1,39 @@
+﻿# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Private research and datasets
+data/
+datasets/
+artifacts/
+models/
+reports/
+outputs/
+*.csv
+*.tsv
+*.parquet
+*.json
+*.jsonl
+*.pkl
+*.joblib
+*.zip
+
+# Exclude unpublished implementation
+src/talentlens/analysis/
+src/talentlens/ingest/
+
+# Local files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
